@@ -1,0 +1,26 @@
+{
+  "disclaimer": "Fake-задания для демонстрации куратора. В реальной системе приходят из LMS.",
+  "assignments": [
+    {"lesson_id": "PEd01", "title": "TZ-Generator через CLEAR", "format": "markdown"},
+    {"lesson_id": "PEd02", "title": "Pocket Assistant Telegram-бот", "format": "код + скрин"},
+    {"lesson_id": "PEd03", "title": "Логи в Google Sheets", "format": "ссылка на таблицу"},
+    {"lesson_id": "PEd04", "title": "A/B-тест двух промптов + сравнение метрик", "format": "Python-скрипт + отчёт"},
+    {"lesson_id": "PEd05", "title": "Handoff Kit для проекта", "format": "markdown"},
+    {"lesson_id": "PEd06", "title": "Локальный Ollama-стенд с бенчмарком", "format": "скрипт + лог"},
+    {"lesson_id": "PEd07", "title": "Vertex AI deployment", "format": "скрин + URL"},
+    {"lesson_id": "PEd08", "title": "План fine-tuning (два проекта)", "format": "markdown"},
+    {"lesson_id": "PEd09", "title": "OpenAI fine-tuning — практический запуск", "format": "model_id + eval"},
+    {"lesson_id": "PEl01", "title": "Архитектура RAG для методиста", "format": "схема + markdown"},
+    {"lesson_id": "PEl02", "title": "LangFlow-агент «Методист РК»", "format": "JSON-flow + скрин"},
+    {"lesson_id": "PEl03", "title": "Классификатор обращений в LangFlow", "format": "JSON-flow + тесты"},
+    {"lesson_id": "PEl04", "title": "LangChain tool-agent на Python", "format": "код + лог"},
+    {"lesson_id": "PEl05", "title": "n8n + LangFlow — production pipeline", "format": "n8n workflow JSON"},
+    {"lesson_id": "PEl06", "title": "FastAPI-обёртка агента + веб-форма", "format": "код + URL"},
+    {"lesson_id": "PEcf07", "title": "Карточка услуги на Avito", "format": "текст (до 3000 символов)"},
+    {"lesson_id": "PEcf08", "title": "Сайт-визитка фрилансера", "format": "URL сайта + скрин"},
+    {"lesson_id": "PEcf09", "title": "Метрики и логирование — интеграция в прод", "format": "код + ссылка на admin endpoint"},
+    {"lesson_id": "PEcf10", "title": "LoRA fine-tune на своём датасете", "format": "adapter + compare-скрипт"},
+    {"lesson_id": "PEcf11", "title": "FAQ-ассистент с RAG + deploy", "format": "URL прода + репо"},
+    {"lesson_id": "PEcf13", "title": "Учебный проект — один из 5 вариантов ТЗ", "format": "URL прода + документация"}
+  ]
+}

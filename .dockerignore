@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.git/
+*.log
+screenshots/
+docs/
+HOMEWORK-ANSWER.*
+streamlit_app/
+scripts/
+teacher-code/

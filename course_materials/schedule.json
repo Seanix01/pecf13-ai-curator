@@ -1,0 +1,54 @@
+{
+  "course_name": "Prompt Engineering 3.0 (Zerocoder)",
+  "start_date": "2026-02-01",
+  "end_date": "2026-05-01",
+  "total_weeks": 13,
+  "modules": [
+    {
+      "module_id": "PEd",
+      "name": "Prompt Engineering Development",
+      "description": "От основ промптов до fine-tuning — 9 уроков",
+      "weeks": [1, 2, 3, 4, 5],
+      "lessons": [
+        {"lesson_id": "PEd01", "deadline": "2026-02-08", "topic": "CLEAR-методология"},
+        {"lesson_id": "PEd02", "deadline": "2026-02-11", "topic": "Pocket Assistant Telegram-бот"},
+        {"lesson_id": "PEd03", "deadline": "2026-02-15", "topic": "Логирование в Google Sheets"},
+        {"lesson_id": "PEd04", "deadline": "2026-02-18", "topic": "A/B-тест промптов"},
+        {"lesson_id": "PEd05", "deadline": "2026-02-22", "topic": "Handoff Kit"},
+        {"lesson_id": "PEd06", "deadline": "2026-02-25", "topic": "Локальные LLM через Ollama"},
+        {"lesson_id": "PEd07", "deadline": "2026-03-01", "topic": "Vertex AI deployment"},
+        {"lesson_id": "PEd08", "deadline": "2026-03-08", "topic": "Fine-tuning — теория"},
+        {"lesson_id": "PEd09", "deadline": "2026-03-15", "topic": "Fine-tuning — практика OpenAI"}
+      ]
+    },
+    {
+      "module_id": "PEl",
+      "name": "Prompt Engineering LangChain/LangFlow",
+      "description": "Экосистема LangChain и LangFlow — 6 уроков",
+      "weeks": [6, 7, 8, 9],
+      "lessons": [
+        {"lesson_id": "PEl01", "deadline": "2026-03-22", "topic": "Введение в LangChain"},
+        {"lesson_id": "PEl02", "deadline": "2026-03-25", "topic": "LangFlow — быстрый старт"},
+        {"lesson_id": "PEl03", "deadline": "2026-03-29", "topic": "MVP в LangFlow — классификатор"},
+        {"lesson_id": "PEl04", "deadline": "2026-04-01", "topic": "LangChain: базовые агенты"},
+        {"lesson_id": "PEl05", "deadline": "2026-04-05", "topic": "Интеграция с n8n"},
+        {"lesson_id": "PEl06", "deadline": "2026-04-08", "topic": "FastAPI + Telegram/Web"}
+      ]
+    },
+    {
+      "module_id": "PEcf",
+      "name": "Portfolio and Client Finding",
+      "description": "Фриланс-практика и портфолио — 6 уроков + учебный проект",
+      "weeks": [10, 11, 12, 13],
+      "lessons": [
+        {"lesson_id": "PEcf07", "deadline": "2026-04-15", "topic": "Avito-карточка услуги"},
+        {"lesson_id": "PEcf08", "deadline": "2026-04-18", "topic": "Сайт-визитка"},
+        {"lesson_id": "PEcf09", "deadline": "2026-04-22", "topic": "Метрики и логирование"},
+        {"lesson_id": "PEcf10", "deadline": "2026-04-25", "topic": "Fine-tune стиля общения"},
+        {"lesson_id": "PEcf11", "deadline": "2026-04-29", "topic": "FAQ-ассистент"},
+        {"lesson_id": "PEcf13", "deadline": "2026-05-01", "topic": "Учебный проект — финал"}
+      ]
+    }
+  ],
+  "disclaimer": "Fake-расписание для демонстрации куратора. В реальной системе данные приходят из LMS через API."
+}
